@@ -50,7 +50,7 @@ public class ComputerScience30S
         // UNIT 1: Introduction to Java (variables, conditionals, loops)
         // =====================================================================
         
-        learnIntroToJava();
+        // learnIntroToJava();
         
         // =====================================================================
         // UNIT 2: Methods (calling, parameters, returning)
@@ -65,13 +65,24 @@ public class ComputerScience30S
         // (functions, procedures, actions) can often be identified by looking 
         // for the 2 round brackets ( )
         
-        learnMethods();  
+        // learnMethods();  
         
         // =====================================================================
         // UNIT 3: Arrays (index, length, traversals, matrices)
         // =====================================================================
         
         learnArrays();
+        
+        // =====================================================================
+        // UNIT 4: Classes (properties, methods, inheritance, association)
+        // =====================================================================
+        LearnClasses learnClasses = new LearnClasses();
+        
+        // NOTE: the line above required us to use the "lightbulb" in NetBeans
+        // to "Create class LearnClasses in source package" which created a new
+        // code module (a "LearnClasses.java" file) that you can see in the  
+        // Projects window on the left in NetBeans (it is a "class" of code we 
+        // will learn about the unit in)  
     }
 
     /**
