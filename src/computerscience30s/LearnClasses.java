@@ -13,5 +13,12 @@ package computerscience30s;
  */
 class LearnClasses {
 
+    public LearnClasses() {
+        System.out.println("Start Learning Classes...");
+        
+        
+        
+        System.out.println("Completed Learning Classes!");
+    }
 
 }

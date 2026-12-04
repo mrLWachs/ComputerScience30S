@@ -71,7 +71,7 @@ public class ComputerScience30S
         // UNIT 3: Arrays (index, length, traversals, matrices)
         // =====================================================================
         
-        learnArrays();
+        // learnArrays();
         
         // =====================================================================
         // UNIT 4: Classes (properties, methods, inheritance, association)
@@ -1507,6 +1507,8 @@ public class ComputerScience30S
         
 }
 
+// <editor-fold> 
+
 // =============================================================================
 // TIPS: for using NetBeans, Java, GitHub, and Mr. Wachs' course:
 // =============================================================================
@@ -1642,6 +1644,7 @@ public class ComputerScience30S
 //      the menu View -> Split -> Vertical (or Horizontal) and Clear when done
 // =============================================================================
 
+// </editor-fold>
 
 
 
