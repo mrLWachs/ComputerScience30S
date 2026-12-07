@@ -40,6 +40,26 @@ class LearnClasses {
         // project). To do this, you can: see tip #30 in the "NetBeans Tips" 
         // comments section at the bottom of the ComputerScience30S code...
         
+        // =====================================================================
+        // (4) OBJECTS
+        // =====================================================================        
+        // The term "object" refers to when you USE the class to create (or 
+        // "instantiate") an object that comes from that class (or an 
+        // "instance" of that class). We use one class to create multiple 
+        // objects (instances). The words are related but do not mean the same 
+        // thing. Objects area specific instances of the general class. 
+        // Analogy: classes are like "cookie cutters", and objects are the 
+        // "cookies" -> ClassName objectName = new ClassName();
+              
+        // NOTE: In past Computer Science courses, when we wrote a line like the  
+        // one below, it related directly to what we are doing in this unit:
+        // Random random = new Random();
+        
+        Person person = new Person();
+        person.talk();
+        
+        
+        
         
         System.out.println("Completed Learning Classes!");
     }
