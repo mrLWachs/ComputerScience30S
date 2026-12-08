@@ -14,6 +14,12 @@ public class Person
     
    // Methods: (things it can do, verbs, actions, return, parameter(s))
 
+   Person() {
+       
+   }
+    
+    
+    
    void born() {
        alive  = true;
        age    = 0;

@@ -56,7 +56,25 @@ class LearnClasses {
         // Random random = new Random();
         
         Person person = new Person();
+        
+        // Class object = new Class() <--- implies a method?
+        
+        person.born();
+               
+        // We can call (invoke) methods within the object
         person.talk();
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
         
         
         
