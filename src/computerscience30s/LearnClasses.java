@@ -71,7 +71,7 @@ class LearnClasses {
         person.talk();
         
         // =====================================================================
-        // (4) ENCAPSULATION (private and public)
+        // (5) ENCAPSULATION (private and public)
         // =====================================================================        
         // A concept applied to both properties and methods of classes to 
         // determine if they can be "used" only within the class or by other 
