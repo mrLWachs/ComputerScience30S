@@ -59,7 +59,7 @@ class LearnClasses {
         
         // Class object = new Class() <--- implies a method?
         
-        person.born();
+        // person.born();
                
         // We can call (invoke) methods within the object
         person.talk();
