@@ -70,6 +70,31 @@ public class Person
         gender = "undefined";
     }
     
+    /**
+     * A third overloaded constructor method, sets the class properties. 
+     * Constructor methods with NO parameters are called default constructors
+     * 
+     * @param name the name of this person
+     * @param age the age of this person
+     * @param gender the identified gender of this person
+     */
+    public Person(String name, int age, String gender) {
+        // Assign the parameter to the property (global variable of this class)
+        // To do this, we use the keyword "this" which acts as a placeholder
+        // for the name of the object (which will be created at a later time)
+        alive       = true;
+        this.age    = age;
+        this.name   = name;
+        this.gender = gender;
+    }
+    
+    
+    
+    
+    
+    
+    
+    
     
     
     /**

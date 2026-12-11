@@ -107,12 +107,24 @@ class LearnClasses {
         // (see examples in the Person class)
         
         // We can create ("declared", "instantiate") another Person object
+        // Creating a second person... (using the 2nd constructor option)
         Person jane = new Person("Jane Doe");
         jane.talk();
         
+        // Create a 3rd person... (using a different constructor method)
+        Person third = new Person("Third Thirty", 3, "three");
+        third.talk();
         
-        
-        
+        // =====================================================================
+        // (7) THIS keyword
+        // =====================================================================        
+        // The keyword "this" is used as a "placeholder" to refer to the object
+        // that will (eventually) be created. Often used in constructor methods
+        // or other methods to refer to the class properties. Often used to 
+        // avoid confusion with any method parameters that have the "same name" 
+        // as the properties. It can also be used to implicitly call (invoke) 
+        // methods within a class as the word "this" makes that implicit 
+        // reference to the object itself (see an example in the Person class)
         
         
         
