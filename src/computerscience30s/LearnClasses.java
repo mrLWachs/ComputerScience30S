@@ -93,6 +93,26 @@ class LearnClasses {
         
         // person.age = 10;
         
+        // =====================================================================
+        // (6) CONSTRUCTOR METHODS
+        // =====================================================================        
+        // These are special methods created in a class that are called 
+        // (invoked) when a class is used to create an object - these methods 
+        // have: (1) The same name as the class (including a capital letter)
+        // and (2) No return type - not even the word "void". They are used to 
+        // set the properties to starting (or "default") values - When the 
+        // constructor is called, it is "creating" an object, or 
+        // "instantiating" an "instance", "declaring" a "variable" of the 
+        // class type. We can also overload the constructor methods 
+        // (see examples in the Person class)
+        
+        // We can create ("declared", "instantiate") another Person object
+        Person jane = new Person("Jane Doe");
+        jane.talk();
+        
+        
+        
+        
         
         
         

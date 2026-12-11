@@ -26,6 +26,7 @@ public class Person
     public  String  gender;    // Represents this person's identified gender
     private boolean alive;     // Represents whether this person is alive or not
 
+    
     // Methods: (things it can do, verbs, actions, return, parameter(s))
     
     /**
@@ -41,9 +42,9 @@ public class Person
      * (global variables) to their starting values ("defaults").
      */
     public Person() {
-        alive = true;
-        age = 0;
-        name = "undefined";
+        alive  = true;
+        age    = 0;
+        name   = "undefined";
         gender = "undefined";
     }
 
@@ -55,6 +56,19 @@ public class Person
     //     age    = 0;
     //     alive  = true;        
     // }
+    
+    /**
+     * Another overloaded (which means multiple methods with the same name, but
+     * different parameters) constructor method
+     * 
+     * @param newName the 'new' name to assign this person object
+     */
+    public Person(String newName) {
+        alive  = true;
+        age    = 0;
+        name   = newName;
+        gender = "undefined";
+    }
     
     
     
