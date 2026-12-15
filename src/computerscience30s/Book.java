@@ -11,6 +11,5 @@ package computerscience30s;
 public class Book 
 {
     // This Book class can remain empty for this example 
-    // (just for learning purposes)...
-    
+    // (just for learning purposes)...    
 }
