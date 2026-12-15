@@ -147,9 +147,10 @@ class LearnClasses {
         student.die();
         student.talk();
         
+        // Now create a second student object ("instance")
+        Student ron = new Student("Ron Weasley", 11, "wizard", 777);
         
-        
-        
+        ron.talk();
         
         
         
