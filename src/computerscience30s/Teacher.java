@@ -32,5 +32,17 @@ public class Teacher extends Person
         index = 0;                        // initializing (set to default value)
     }
     
+    /**
+     * Enrolls the passed Student object to the Teacher's array (encapsulated)
+     * property
+     * 
+     * @param student the Student object to enroll
+     */
+    public void enroll(Student student) {
+        students[index] = student;       // Assigning the parameter to the array
+        index++;                     // Advance index to the next array location
+        if (index >= MAX) index = 0;      // Error check the bounds of the array
+    }
+    
     
 }

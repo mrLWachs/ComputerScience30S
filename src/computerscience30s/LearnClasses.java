@@ -195,25 +195,17 @@ class LearnClasses {
         Husky husky = new Husky("Havoc", 19, "Dog", 2665);
         husky.talk();
         
+        // Make a Teacher instance (an object)
+        Teacher teacher = new Teacher("Mr. Wachs");
         
+        // Assign student objects to this teacher 
+        // "give the teacher some students"  
+        teacher.enroll(student);
+        teacher.enroll(ron);
+        teacher.enroll(husky);
         
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
+        // Now call our inherited method (but over-ridden)
+        teacher.talk();
         
         System.out.println("Completed Learning Classes!");
     }
