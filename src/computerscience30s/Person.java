@@ -87,16 +87,7 @@ public class Person
         this.name   = name;
         this.gender = gender;
     }
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
+        
     /**
      * The person dies (changing/modifying) the encapsulated (private) property
      * (alive) through this method
@@ -117,11 +108,26 @@ public class Person
      */
     public void talk() {
         if (alive) {
-            System.out.println(name + " is " + age + " identifies " + gender);
+            // Private methods (sometimes called "helper" methods or "utility"
+            // methods) CAN be called within a class (but not outside the class)
+            String thought = think();
+            System.out.println(thought);
         } 
         else {
             System.out.println("Booooooo!");
         }
     }
 
+    /**
+     * This method is a private (encapsulated) method means it can be called 
+     * (invoked) only from inside the class by other methods of the class. 
+     * Private methods are rare and sometimes called "helper" or "utility"
+     * methods as they just help other methods.
+     * 
+     * @return information about the person (name, age, gender)
+     */
+    private String think() {
+        return name + " is " + age + " identifies " + gender;
+    }
+    
 }

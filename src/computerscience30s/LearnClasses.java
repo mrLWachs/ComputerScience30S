@@ -138,7 +138,7 @@ class LearnClasses {
         // as a "is a" relationship (see an example in the Student class)
         
         Student student = new Student();
-        // Change the student object's properties
+        // Change the student object's 'inherited' properties (from Person)
         student.name = "Stu Dent";
         student.gender = "student";
         // Now call (invoke) the 'inherited' methods...
@@ -150,12 +150,52 @@ class LearnClasses {
         // Now create a second student object ("instance")
         Student ron = new Student("Ron Weasley", 11, "wizard", 777);
         ron.talk();
+        // Call (invoke) methods specifically for the student class
         ron.study();
         ron.talk();
         ron.slackOff();
         ron.talk();
         ron.cram();
         ron.talk();
+        
+        // =====================================================================
+        // (9) SUPER KEYWORD
+        // =====================================================================        
+        // The keyword "super" is also used as a reference to the parent class 
+        // that this class inherits from (extends). Used with the dot operator,
+        // you can access any public properties or call any public methods from
+        // the parent or "super" class (you can see an example of this in the
+        // "Student" class)
+        
+        // =====================================================================
+        // (10) OVER-RIDE METHODS
+        // =====================================================================        
+        // A type of method - so this means (like the unit on methods) it may 
+        // or may not have parameter(s) and it may or may not (void) return 
+        // something. This applies to classes that inherit from another class.
+        // It is similar to the concept of over-loading a method (two or 
+        // methods with the same name but different parameters) - but not quite
+        // the same. The method is named the same name (with the same parameter
+        // list) as a method that was already inherited from the super (parent)
+        // class. Instead of calling the inherited method, when you call this 
+        // method from the sub (child) class, this sub classes method code 
+        // "over-rides" that method and it's code runs instead (you can see an 
+        // example of this in the "Student" class with the talk() method)
+        
+        // =====================================================================
+        // (11) POLYMORPHISM
+        // =====================================================================        
+        // Is the idea that our code can adapt or change ("morph") to many 
+        // ("poly") different types of objects. For example, a method that can 
+        // take a class type as a parameter will accept all objects of that 
+        // type, but also all children (sub-class) objects of that class as well
+        // (you can see an example of this if you complete the bonus section of
+        // this example...)
+        
+        
+        
+        
+        
         
         
         
