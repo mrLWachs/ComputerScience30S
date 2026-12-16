@@ -192,8 +192,8 @@ class LearnClasses {
         // (you can see an example of this if you complete the bonus section of
         // this example...)
         
-        
-        
+        Husky husky = new Husky("Havoc", 19, "Dog", 2665);
+        husky.talk();
         
         
         

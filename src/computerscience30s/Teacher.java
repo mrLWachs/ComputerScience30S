@@ -2,14 +2,35 @@
 package computerscience30s;
  
 /**
- * Teacher.java - description
+ * Teacher.java - represents a Teacher. This class uses inheritance to inherit
+ * the properties and methods from the Person class. This class also 
+ * "associates" with the Student class by making a reference to them within 
+ * the class. This is sometimes simplified as a "has a" relationship.
  *
- * @author YOUR NAME
+ * @author Mr. Wachs
  * @since Dec 16, 2026, 8:50:02 AM
  */
-public class Teacher 
+public class Teacher extends Person
 {
 
+    // Encapsulated property, association ("has a") relationship to the 
+    // Student class, an array
+    private Student[] students;
+    private int index;                  // Used as a index counter for the array
+    private final int MAX = 100;          // Constant maximum number of students
+    
+    
+    /**
+     * Constructor for the class sets class properties
+     * 
+     * @param name the name for this Teacher Person
+     */
+    public Teacher(String name) {
+        super(name, 57, "teacher");
+        // Build ("instantiate") the array
+        students = new Student[MAX];      // initializing the array
+        index = 0;                        // initializing (set to default value)
+    }
     
     
 }
