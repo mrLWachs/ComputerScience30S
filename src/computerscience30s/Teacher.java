@@ -44,5 +44,22 @@ public class Teacher extends Person
         if (index >= MAX) index = 0;      // Error check the bounds of the array
     }
     
+    /**
+     * This method outputs the teacher information (with the inherited talk 
+     * method) and then loops through all (active) students and makes them
+     * study and talk...
+     */
+    @Override
+    public void talk() {
+        super.talk();
+        System.out.println("\tHere are my students...\n");
+        // Loop through (traverse) the array...
+        for (int i = 0; i < students.length; i++) {
+            if (students[i] != null) {
+                students[i].study();
+                students[i].talk();
+            }
+        }
+    }    
     
 }
